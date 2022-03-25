@@ -2,7 +2,7 @@
 * docker and docker-compose
 
 ## GCP
-* create service account
+* create service account and select `Pub/Sub Admin`
 <br/>![image](https://user-images.githubusercontent.com/5511042/160053875-298c931a-9704-4414-a214-923dfc1fd220.png)
 * generate json key, download, move the file to project root directory, and rename to `service-account.json`
 
