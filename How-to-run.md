@@ -1,6 +1,11 @@
 # Prerequisite
 * docker and docker-compose
 
+## GCP
+* create service account
+<br/>![image](https://user-images.githubusercontent.com/5511042/160053875-298c931a-9704-4414-a214-923dfc1fd220.png)
+* generate json key, download, move the file to project root directory, and rename to `service-account.json`
+
 * create topic ([here](https://console.cloud.google.com/cloudpubsub/topic/list))
 <br/>![截圖 2022-03-25 下午12 21 23](https://user-images.githubusercontent.com/5511042/160053709-a89a9826-caf5-432a-9f44-6c4901700cba.png)
 
@@ -11,6 +16,11 @@
 <br/><br/>
 
 # How to run
+
+* create `.env` file and edit `GCP_PROJ_ID` in the file
+```
+cp .env.example .env
+```
 
 * run command
 ```
