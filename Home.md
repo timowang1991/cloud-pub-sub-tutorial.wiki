@@ -9,4 +9,4 @@ Welcome to the cloud-pub-sub-tutorial wiki!
 
 ## Scaling
 * if using pull subscription, only one container will receive the same message
-![image](https://user-images.githubusercontent.com/5511042/160333997-6c6ec960-1c2f-42cd-aea0-ef399073cb98.png)
+![GameFi Backend-Page-15 drawio](https://user-images.githubusercontent.com/5511042/160334156-346908ab-9ba0-4373-bbf7-dda92512d1a0.png)
