@@ -32,8 +32,13 @@ docker-compose up
 curl --location --request POST 'http://localhost:8001/api/orders/create' \
 --header 'Content-Type: application/json' \
 --data-raw '{
-    "hello": "world",
-    "whatever": "whatever"
+    "data": {
+        "hello": "world",
+        "whatever": "whatever123"
+    },
+    "attributes": {
+        "attr1": "value1"
+    }
 }'
 ```
 
