@@ -13,7 +13,7 @@ Welcome to the cloud-pub-sub-tutorial wiki!
 
 <br/><br/>
 
-## Sample
+## Pub/Sub Push Subscription Sample
 ```json
 {
     "message": {
